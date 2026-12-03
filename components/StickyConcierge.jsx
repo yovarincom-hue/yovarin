@@ -6,6 +6,7 @@ import ConsultationModal from './ConsultationModal';
 
 export default function StickyConcierge() {
   const [visible, setVisible] = useState(true);
+  const [mobileOpen, setMobileOpen] = useState(false);
   const [modalOpen, setModalOpen] = useState(false);
 
   // X button clicked → completely unmount the popup
@@ -14,8 +15,11 @@ export default function StickyConcierge() {
   return (
     <>
       <aside
+        id="mobile-concierge"
         aria-label="Private Enterprise Concierge"
-        className="fixed bottom-5 right-5 z-50 w-[320px] sm:w-80"
+        className={`fixed bottom-4 left-4 right-4 z-50 max-h-[calc(100dvh-2rem)] overflow-y-auto lg:bottom-5 lg:left-auto lg:right-5 lg:max-h-none lg:overflow-visible lg:w-80 ${
+          mobileOpen ? 'block' : 'hidden lg:block'
+        }`}
       >
         <div className="rounded-2xl border border-gold-500/40 bg-slate-950/96 backdrop-blur-xl p-4 shadow-2xl shadow-black/70 space-y-3 relative overflow-hidden">
 
@@ -38,7 +42,13 @@ export default function StickyConcierge() {
             {/* CLOSE — sets visible=false → renders null */}
             <button
               type="button"
-              onClick={() => setVisible(false)}
+              onClick={() => {
+                if (window.matchMedia('(min-width: 1024px)').matches) {
+                  setVisible(false);
+                } else {
+                  setMobileOpen(false);
+                }
+              }}
               aria-label="Close concierge"
               className="relative z-10 p-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-400 hover:text-white transition-colors cursor-pointer"
             >
@@ -87,6 +97,20 @@ export default function StickyConcierge() {
           </div>
         </div>
       </aside>
+
+      {visible && !mobileOpen && (
+        <button
+          type="button"
+          onClick={() => setMobileOpen(true)}
+          aria-label="Open private concierge"
+          aria-expanded={mobileOpen}
+          aria-controls="mobile-concierge"
+          className="fixed bottom-4 right-4 z-50 inline-flex items-center gap-2 rounded-full border border-gold-500/40 bg-slate-950/95 px-4 py-3 text-xs font-semibold text-white shadow-xl shadow-black/30 lg:hidden"
+        >
+          <MessageSquare className="h-4 w-4 text-emerald-400" />
+          Contact Yovarin
+        </button>
+      )}
 
       <ConsultationModal
         isOpen={modalOpen}
