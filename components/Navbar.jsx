@@ -108,8 +108,11 @@ export default function Navbar() {
           <div className="flex items-center justify-between gap-4">
             
             {/* Brand Logo */}
-            <Link href="/" className="cursor-pointer shrink-0">
+            <Link href="/" className="hidden cursor-pointer shrink-0 lg:block">
               <LuxuryLogo size="md" />
+            </Link>
+            <Link href="/" className="cursor-pointer shrink-0 lg:hidden">
+              <LuxuryLogo size="sm" showSubtitle={false} />
             </Link>
 
             {/* Desktop Navigation — compact labels, tighter gaps */}
