@@ -1,29 +1,30 @@
-import { NextResponse } from 'next/server';
-import { isAuthorizedAdmin } from '@/lib/cloudflare-access';
+import { adminJson, authorizeAdminRequest } from '@/lib/admin-api-security';
 import { updateConsultationLeadStatus } from '@/lib/database';
 
 const LEAD_STATUSES = new Set(['new', 'contacted', 'scheduled', 'closed']);
 
 export async function PATCH(request, { params }) {
   try {
-    if (!(await isAuthorizedAdmin(request))) {
-      return NextResponse.json({ error: 'Unauthorized.' }, { status: 401 });
-    }
+    const authorization = await authorizeAdminRequest(request, {
+      roles: ['owner', 'admin', 'agent'],
+      mutation: true,
+    });
+    if (authorization.response) return authorization.response;
 
     const body = await request.json().catch(() => null);
     if (!body || !LEAD_STATUSES.has(body.status)) {
-      return NextResponse.json({ error: 'Invalid lead status.' }, { status: 400 });
+      return adminJson({ error: 'Invalid lead status.' }, { status: 400 });
     }
 
     const updated = await updateConsultationLeadStatus(params.id, body.status);
     if (!updated) {
-      return NextResponse.json({ error: 'Consultation lead not found.' }, { status: 404 });
+      return adminJson({ error: 'Consultation lead not found.' }, { status: 404 });
     }
 
-    return NextResponse.json({ success: true });
+    return adminJson({ success: true });
   } catch (error) {
     console.error('Admin lead update failed:', error);
-    return NextResponse.json(
+    return adminJson(
       { error: 'Could not update consultation lead.' },
       { status: 500 }
     );

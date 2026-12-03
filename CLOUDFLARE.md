@@ -14,8 +14,8 @@ leads and newsletter subscribers stored in Cloudflare D1.
    `https://yovarin.yovarin.workers.dev/`.
 
 The `yovarin-db` database is already provisioned for this project. Migrations
-create the consultation-lead, newsletter-subscriber, and account-authentication
-tables. Do not apply a destructive migration.
+create the consultation-lead, newsletter-subscriber, account-authentication,
+and CRM tables. Do not apply a destructive migration.
 
 ### Automatic deployment from GitHub
 
@@ -80,26 +80,43 @@ For local development, copy `.dev.vars.example` to `.dev.vars` and provide the
 secret values. `NEXT_PUBLIC_TURNSTILE_SITE_KEY` must also be set in the build
 environment.
 
-## Private admin dashboard
+## Private CRM admin dashboard
 
-The dashboard is available at `/admin`. Create a Cloudflare Access self-hosted
-application covering `/admin*` and `/api/admin/*`, and restrict its allow policy
-to the intended administrator. Configure these Worker variables:
+The CRM is available at `/admin`. Create a Cloudflare Access self-hosted
+application covering `/admin*` and `/api/admin/*`, require MFA in its Access
+policy, and allow only approved staff. Configure these Worker variables:
 
-- `ADMIN_EMAIL`: the exact email allowed to view lead and subscriber records.
+- `ADMIN_EMAIL`: the exact email for the immutable owner account.
 - `CF_ACCESS_TEAM_DOMAIN`: the Access team hostname, such as
   `your-team.cloudflareaccess.com`.
 - `CF_ACCESS_AUD`: the Access application's audience tag.
 
-Admin API routes independently verify the Access JWT signature, issuer,
-audience, expiration, and email before querying D1. The dashboard cannot read
-records until these variables are configured and the Access application is
-active.
+The configured `ADMIN_EMAIL` has the Owner role. Only the owner can add or
+change CRM team roles in the dashboard. Other staff must first be allowed by
+Cloudflare Access, then be added on the CRM Team page as Admin, Agent, or
+Viewer. Changing a CRM role does not change the separate Cloudflare Access
+policy.
+
+Admin API routes independently verify the Cloudflare Access JWT signature,
+issuer, audience, expiration, and email before querying D1. Mutations require
+same-origin browser requests. CRM responses are not cached; changes are
+recorded in an append-only audit log; D1 writes use parameterized queries; CSV
+imports are limited to 100 contacts; exports neutralize spreadsheet formula
+prefixes. The separate `ADMIN_API_LIMITER` binding limits each admin to 120
+read and 120 write requests per minute. Apply migration `0003_crm.sql` and
+deploy the `ADMIN_API_LIMITER` binding from `wrangler.jsonc` before using CRM.
+
+The CRM includes contacts, companies, an opportunity pipeline, tasks, activity
+notes, consultation leads, newsletter subscribers, reports, CSV import/export,
+role management, and audit history. Archive/close actions preserve records
+rather than physically deleting them.
 
 Cloudflare Access public-hostname applications require an active domain zone.
-The current `workers.dev` hostname cannot be used to finish this setup, so the
-admin API correctly denies all requests until an owned domain is added to
-Cloudflare and Access is configured for it.
+The `workers.dev` hostname cannot be protected by a public-hostname Access app.
+Use an owned domain configured in Cloudflare and ensure the Access application
+covers both dashboard and API paths before granting staff access.
+`keep_vars` is enabled in `wrangler.jsonc` so deployments preserve runtime
+variables configured in the Cloudflare dashboard.
 
 ## Email
 
