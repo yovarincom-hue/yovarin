@@ -34,22 +34,24 @@ export default function LuxuryLogo({ size = 'md', showSubtitle = true }) {
             aria-hidden="true"
           >
             <path
-              d="M47 19c-4-4-9-6-15-6-9 0-15 5-15 12 0 6 5 9 15 11 10 2 15 5 15 12 0 7-7 12-17 12-7 0-13-2-18-7"
+              d="M47 12H31c-9 0-15 5-15 12 0 6 4 9 14 11l8 2c9 2 13 5 13 12 0 7-6 12-15 12H17"
               stroke="#34d399"
-              strokeWidth="6"
+              strokeWidth="5.5"
               strokeLinecap="round"
+              strokeLinejoin="round"
             />
-            <circle cx="46.5" cy="19" r="3" fill="#d9b671" />
+            <path d="M20 49h8" stroke="#d9b671" strokeWidth="2" strokeLinecap="round" />
+            <circle cx="47" cy="12" r="3" fill="#d9b671" />
+            <circle cx="17" cy="61" r="2" fill="#6ee7b7" />
           </svg>
         </div>
       </div>
 
       <div className="flex flex-col">
         <div className="flex items-center gap-1.5 leading-none">
-          <span className={`${textSizes[size]} font-bold tracking-[0.1em] font-sans uppercase text-slate-900 dark:text-white transition-colors`}>
-            Softagenz
+          <span className={`${textSizes[size]} font-bold tracking-tight font-sans text-slate-900 dark:text-white transition-colors`}>
+            Soft<span className="text-emerald-600 dark:text-emerald-400">agenz</span>
           </span>
-          <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 ml-0.5" />
         </div>
         {showSubtitle && (
           <span className="text-[9px] uppercase tracking-[0.28em] text-gold-700 dark:text-gold-400 font-mono font-bold mt-1">
