@@ -24,8 +24,8 @@ export default function LuxuryLogo({ size = 'md', showSubtitle = true }) {
   return (
     <div className="flex items-center gap-3 group select-none">
       <div className={`${iconSizes[size]} relative rounded-2xl p-[1.5px] bg-gradient-to-br from-gold-100 via-gold-500 to-amber-800 shadow-lg shadow-amber-900/20 group-hover:shadow-gold-500/35 group-hover:scale-105 transition-all duration-300`}>
-        <div className="w-full h-full bg-[#080b12] rounded-[14px] flex items-center justify-center relative overflow-hidden">
-          <div className="absolute inset-0 bg-gradient-to-br from-gold-300/10 via-transparent to-emerald-500/10 pointer-events-none" />
+        <div className="w-full h-full bg-[#f8f3e5] dark:bg-[#080b12] rounded-[14px] flex items-center justify-center relative overflow-hidden">
+          <div className="absolute inset-0 bg-gradient-to-br from-gold-500/15 via-transparent to-emerald-500/10 dark:from-gold-300/10 pointer-events-none" />
           <svg
             className={svgSizes[size]}
             viewBox="0 0 64 64"
@@ -36,7 +36,7 @@ export default function LuxuryLogo({ size = 'md', showSubtitle = true }) {
             <text
               x="8"
               y="39"
-              fill="#d9b671"
+              className="fill-[#8a642c] dark:fill-[#d9b671]"
               fontFamily="Georgia, 'Times New Roman', serif"
               fontSize="40"
               fontWeight="500"
@@ -46,7 +46,7 @@ export default function LuxuryLogo({ size = 'md', showSubtitle = true }) {
             <text
               x="30"
               y="55"
-              fill="#f5e1b5"
+              className="fill-[#5d431d] dark:fill-[#fff0c2]"
               fontFamily="Georgia, 'Times New Roman', serif"
               fontSize="40"
               fontWeight="500"
