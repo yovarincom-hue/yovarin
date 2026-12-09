@@ -32,7 +32,7 @@ export default function CaseStudiesPage() {
             </h1>
 
             <p className="text-slate-600 dark:text-slate-300 text-sm sm:text-base leading-relaxed font-light">
-              Explore how Yovarin engineered tailored ERPNext and custom web solutions for high-volume manufacturing, regional retail distribution, livestock genetics, and field energy operations.
+              Explore how Softagenz engineered tailored ERPNext and custom web solutions for high-volume manufacturing, regional retail distribution, livestock genetics, and field energy operations.
             </p>
 
             <div className="pt-2 flex flex-wrap items-center justify-center gap-4">

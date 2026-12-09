@@ -96,7 +96,7 @@ export default function ConsultationModal({ isOpen, onClose }) {
                 Private Technical Consultation &bull; Architecture Scope
               </h3>
               <p className="text-[11px] text-gold-400/90 font-mono">
-                Direct engagement with Yovarin Principal Solutions Architects
+                Direct engagement with Softagenz Principal Solutions Architects
               </p>
             </div>
           </div>

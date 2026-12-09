@@ -35,7 +35,7 @@ export default function ProductsPage() {
             </div>
             
             <h1 className="text-4xl sm:text-5xl font-extrabold font-serif text-slate-900 dark:text-white tracking-tight">
-              Yovarin <span className="text-gradient-gold">Desk</span> &amp; Yovarin <span className="text-cyan-700 dark:text-cyan-400">Pilot AI</span>
+              Softagenz <span className="text-gradient-gold">Desk</span> &amp; Softagenz <span className="text-cyan-700 dark:text-cyan-400">Pilot AI</span>
             </h1>
 
             <p className="text-slate-600 dark:text-slate-300 text-sm sm:text-base leading-relaxed font-light">
@@ -48,7 +48,7 @@ export default function ProductsPage() {
                 className="btn-luxury-gold px-6 py-3 text-xs font-bold rounded-xl flex items-center gap-2"
               >
                 <Palette className="w-4 h-4" />
-                <span>Explore Yovarin Desk</span>
+                <span>Explore Softagenz Desk</span>
               </a>
               <a
                 href="#pilot-demo"
@@ -64,12 +64,12 @@ export default function ProductsPage() {
         {/* Feature Showcase Component */}
         <ProductsShowcase />
 
-        {/* Interactive Desk Theme Studio (Yovarin Desk) */}
+        {/* Interactive Desk Theme Studio (Softagenz Desk) */}
         <div id="theme-studio" className="scroll-mt-20">
           <DeskThemeStudio />
         </div>
 
-        {/* Interactive Pilot AI Simulator (Yovarin Pilot) */}
+        {/* Interactive Pilot AI Simulator (Softagenz Pilot) */}
         <div id="pilot-demo" className="scroll-mt-20">
           <PilotDemoSimulator />
         </div>
@@ -77,7 +77,7 @@ export default function ProductsPage() {
         {/* Comparison Matrix Table */}
         <section className="py-20 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center space-y-2 mb-10">
-            <h3 className="text-2xl sm:text-3xl font-bold font-serif text-slate-900 dark:text-white">Why Yovarin Pilot Beats Generic AI</h3>
+            <h3 className="text-2xl sm:text-3xl font-bold font-serif text-slate-900 dark:text-white">Why Softagenz Pilot Beats Generic AI</h3>
             <p className="text-xs text-slate-500 dark:text-slate-400">Enterprise data requires permission-checked ERP APIs, narrowly scoped read-only credentials, and an approved AI provider.</p>
           </div>
 
@@ -86,7 +86,7 @@ export default function ProductsPage() {
               <thead className="bg-gold-500/10 border-b border-gold-500/20 text-slate-700 dark:text-slate-300 font-mono text-[11px]">
                 <tr>
                   <th className="p-4 font-semibold">Capability / Architecture</th>
-                  <th className="p-4 font-semibold text-gold-700 dark:text-gold-300">Yovarin Pilot AI</th>
+                  <th className="p-4 font-semibold text-gold-700 dark:text-gold-300">Softagenz Pilot AI</th>
                   <th className="p-4 font-semibold text-slate-500 dark:text-slate-400">Generic ChatGPT / Third-Party Bots</th>
                 </tr>
               </thead>
@@ -128,7 +128,7 @@ export default function ProductsPage() {
               href="/contact"
               className="btn-luxury-gold px-6 py-3 text-xs font-bold rounded-xl inline-flex items-center gap-2"
             >
-              <span>Deploy Yovarin Pilot &amp; Desk In Your Organization</span>
+              <span>Deploy Softagenz Pilot &amp; Desk In Your Organization</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
           </div>

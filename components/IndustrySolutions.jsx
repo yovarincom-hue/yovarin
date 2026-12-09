@@ -151,7 +151,7 @@ export default function IndustrySolutions({ onOpenConsultation }) {
               <div className="space-y-3">
                 <div className="p-4 rounded-xl bg-rose-500/10 border border-rose-500/25 text-xs space-y-1">
                   <span className="text-[10px] uppercase font-bold text-rose-600 dark:text-rose-400 flex items-center gap-1 font-mono">
-                    The Challenge Before Yovarin
+                    The Challenge Before Softagenz
                   </span>
                   <p className="text-slate-700 dark:text-slate-300 leading-relaxed">
                     {activeIndustry.painPoint}
@@ -160,7 +160,7 @@ export default function IndustrySolutions({ onOpenConsultation }) {
 
                 <div className="p-4 rounded-xl bg-gold-500/10 border border-gold-500/30 text-xs space-y-1">
                   <span className="text-[10px] uppercase font-bold text-gold-700 dark:text-gold-400 flex items-center gap-1 font-mono">
-                    The Yovarin Engineering Solution
+                    The Softagenz Engineering Solution
                   </span>
                   <p className="text-slate-700 dark:text-slate-300 leading-relaxed">
                     {activeIndustry.solution}

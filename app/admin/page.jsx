@@ -580,7 +580,7 @@ export default function AdminPage() {
     <main className="min-h-screen bg-slate-950 text-slate-100">
       <header className="border-b border-slate-800 bg-slate-950/95">
         <div className="mx-auto flex max-w-[1500px] flex-wrap items-center justify-between gap-4 px-4 py-5 sm:px-7">
-          <div><p className="text-xs font-semibold uppercase tracking-[0.2em] text-gold-400">Yovarin · Secure Workspace</p><h1 className="mt-1 text-2xl font-semibold sm:text-3xl">CRM Dashboard</h1></div>
+          <div><p className="text-xs font-semibold uppercase tracking-[0.2em] text-gold-400">Softagenz · Secure Workspace</p><h1 className="mt-1 text-2xl font-semibold sm:text-3xl">CRM Dashboard</h1></div>
           <div className="flex items-center gap-3"><span className="hidden text-right text-xs text-slate-400 sm:block">{summary?.admin?.email}<span className="block capitalize text-gold-300">{role || 'Checking role…'}</span></span><a href="/cdn-cgi/access/logout" className="inline-flex items-center gap-2 rounded-lg border border-slate-700 px-3 py-2 text-xs text-slate-300 hover:border-gold-500"><LogOut className="h-4 w-4" />Sign out</a><a href="/" className="text-xs text-slate-400 hover:text-white">Website</a></div>
         </div>
       </header>

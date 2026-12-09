@@ -4,19 +4,19 @@ import LuxuryBackground from '@/components/LuxuryBackground';
 
 export const metadata = {
   metadataBase: new URL('https://yovarin.workers.dev'),
-  title: 'Yovarin | Bespoke Enterprise Web Applications, ERPNext & AI Architecture',
-  description: 'Bespoke enterprise engineering firm specializing in high-performance Next.js web applications, full-cycle ERPNext implementations, Yovarin Desk, and private read-only AI Pilots.',
+  title: 'Softagenz | Bespoke Enterprise Web Applications, ERPNext & AI Architecture',
+  description: 'Softagenz is a bespoke enterprise engineering firm specializing in high-performance Next.js web applications, full-cycle ERPNext implementations, Softagenz Desk, and private read-only AI Pilots.',
   keywords: [
     'luxury enterprise web development',
     'ERPNext implementation',
     'Frappe framework architect',
     'Next.js 14 luxury web app',
-    'Yovarin Desk theme',
+    'Softagenz Desk theme',
     'read-only AI copilot',
     'bespoke software engineering'
   ],
   authors: [
-    { name: 'Yovarin Technologies' },
+    { name: 'Softagenz Technologies' },
     { name: 'Rizwanshahani', url: 'https://github.com/Rizwanshahani' },
   ],
   icons: {
@@ -25,10 +25,10 @@ export const metadata = {
     apple: '/favicon.svg',
   },
   openGraph: {
-    title: 'Yovarin | Bespoke Enterprise Web & ERP Solutions',
+    title: 'Softagenz | Bespoke Enterprise Web & ERP Solutions',
     description: 'Elevate your operations with bespoke Next.js web applications, ERPNext implementation, and private read-only AI copilots.',
     url: 'https://yovarin.workers.dev/',
-    siteName: 'Yovarin Technologies',
+    siteName: 'Softagenz Technologies',
     locale: 'en_US',
     type: 'website',
   },

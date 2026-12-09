@@ -32,7 +32,7 @@ The Worker must also have the runtime secrets `AUTH_SECRET`,
 `TURNSTILE_SECRET_KEY`, and `RESEND_API_KEY`, plus the `EMAIL_FROM` variable.
 Set those in Cloudflare before relying on account registration and recovery.
 
-## Yovarin Pilot AI
+## Softagenz Pilot AI
 
 The Pilot endpoint uses an OpenAI-compatible chat-completions API and a
 permission-limited ERPNext/Frappe API account. Configure these Worker variables
@@ -45,7 +45,7 @@ and secrets before enabling live queries:
 - `FRAPPE_BASE_URL`: HTTPS URL of the ERPNext site.
 - `FRAPPE_API_KEY` and `FRAPPE_API_SECRET`: credentials for a dedicated
   read-only ERPNext user (both Worker secrets).
-- `PILOT_ALLOWED_EMAILS`: comma-separated email addresses of verified Yovarin
+- `PILOT_ALLOWED_EMAILS`: comma-separated email addresses of verified Softagenz
   accounts permitted to query this shared ERP connection.
 
 Grant that ERPNext user read-only access only to the required `Sales Invoice`,
@@ -57,7 +57,7 @@ to the configured AI provider. Confirm your organization's data-processing
 requirements with that provider before adding credentials. The Pilot also
 requires the existing `API_LIMITER`, `TURNSTILE_SECRET_KEY`, and
 `NEXT_PUBLIC_TURNSTILE_SITE_KEY` settings. Requests require a signed-in,
-verified Yovarin account whose email is on `PILOT_ALLOWED_EMAILS`; this
+verified Softagenz account whose email is on `PILOT_ALLOWED_EMAILS`; this
 allowlist is required because the configured Frappe API identity is shared
 across requests and does not inherit each visitor's ERPNext identity.
 
@@ -70,7 +70,7 @@ sections do not require a separate feature-activation flag.
 
 ## Form protection
 
-Create a Cloudflare Turnstile widget that permits `yovarin.yovarin.workers.dev`.
+Create a Cloudflare Turnstile widget that permits `softagenz.softagenz.workers.dev`.
 Set `NEXT_PUBLIC_TURNSTILE_SITE_KEY` in the build environment and
 `TURNSTILE_SECRET_KEY` as a Worker secret. Public form submissions are rate
 limited using the `API_LIMITER` binding and rejected if Turnstile is missing or

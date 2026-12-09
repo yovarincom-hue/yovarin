@@ -1,8 +1,8 @@
 {
-  "name": "yovarin",
+  "name": "softagenz",
   "version": "1.0.0",
   "private": true,
-  "description": "Yovarin Enterprise ERPNext Implementation, Yovarin Desk & AI Pilot",
+  "description": "Softagenz Enterprise ERPNext Implementation, Softagenz Desk & AI Pilot",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

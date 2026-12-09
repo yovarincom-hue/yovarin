@@ -67,7 +67,7 @@ export default function StickyConcierge() {
           {/* CTA buttons */}
           <div className="grid grid-cols-2 gap-2 relative">
             <a
-              href="https://wa.me/923090687624?text=Hello%20Yovarin%20Technologies,%20I%20would%20like%20to%20discuss%20our%20enterprise%20software%20requirements."
+              href="https://wa.me/923090687624?text=Hello%20Softagenz%20Technologies,%20I%20would%20like%20to%20discuss%20our%20enterprise%20software%20requirements."
               target="_blank"
               rel="noopener noreferrer"
               className="py-2 px-3 rounded-xl bg-emerald-950/80 hover:bg-emerald-900 border border-emerald-500/30 text-emerald-300 text-[11px] font-semibold flex items-center justify-center gap-1.5 transition-all"
@@ -108,7 +108,7 @@ export default function StickyConcierge() {
           className="fixed bottom-4 right-4 z-50 inline-flex items-center gap-2 rounded-full border border-gold-500/40 bg-slate-950/95 px-4 py-3 text-xs font-semibold text-white shadow-xl shadow-black/30 lg:hidden"
         >
           <MessageSquare className="h-4 w-4 text-emerald-400" />
-          Contact Yovarin
+          Contact Softagenz
         </button>
       )}
 

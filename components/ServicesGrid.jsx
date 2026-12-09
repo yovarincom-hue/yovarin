@@ -149,7 +149,7 @@ export default function ServicesGrid({ onOpenConsultation }) {
               Direct Senior-Led Engineering Model
             </h4>
             <p className="text-xs text-slate-400 max-w-xl">
-              Unlike traditional consultancies that pass your project to junior contractors, Yovarin clients collaborate directly with senior ERP architects with a decade of Frappe core experience.
+              Unlike traditional consultancies that pass your project to junior contractors, Softagenz clients collaborate directly with senior ERP architects with a decade of Frappe core experience.
             </p>
           </div>
           <button

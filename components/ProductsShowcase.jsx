@@ -50,7 +50,7 @@ export default function ProductsShowcase({ onOpenPilotDemo, onOpenConsultation }
                 }`}
               >
                 <LayoutGrid className="w-4 h-4" />
-                <span>Yovarin Desk</span>
+                <span>Softagenz Desk</span>
                 <span className="text-[10px] px-1.5 py-0.5 rounded bg-black/10 dark:bg-white/10 uppercase font-mono">Theme</span>
               </button>
               <button
@@ -62,14 +62,14 @@ export default function ProductsShowcase({ onOpenPilotDemo, onOpenConsultation }
                 }`}
               >
                 <Bot className="w-4 h-4" />
-                <span>Yovarin Pilot</span>
+                <span>Softagenz Pilot</span>
                 <span className="text-[10px] px-1.5 py-0.5 rounded bg-black/10 dark:bg-white/10 uppercase font-mono">AI Agent</span>
               </button>
             </div>
           </div>
         </div>
 
-        {/* Tab Content: Yovarin Desk */}
+        {/* Tab Content: Softagenz Desk */}
         {activeTab === 'desk' && (
           <div className="mt-14 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center animate-in fade-in duration-300">
             <div className="lg:col-span-6 space-y-6">
@@ -80,7 +80,7 @@ export default function ProductsShowcase({ onOpenPilotDemo, onOpenConsultation }
                 Transform ERPNext into a Sleek, Modern Enterprise SaaS Platform
               </h3>
               <p className="text-slate-600 dark:text-slate-300 text-sm sm:text-base leading-relaxed font-light">
-                Standard ERP interfaces can feel clunky, crowded, and dated. <strong className="text-slate-900 dark:text-white font-medium">Yovarin Desk</strong> replaces the default ERPNext view with a refined, high-contrast, distraction-free interface built for rapid operational workflows.
+                Standard ERP interfaces can feel clunky, crowded, and dated. <strong className="text-slate-900 dark:text-white font-medium">Softagenz Desk</strong> replaces the default ERPNext view with a refined, high-contrast, distraction-free interface built for rapid operational workflows.
               </p>
 
               <div className="space-y-3 pt-2">
@@ -151,7 +151,7 @@ export default function ProductsShowcase({ onOpenPilotDemo, onOpenConsultation }
                       <div className="w-6 h-6 rounded bg-gold-500 flex items-center justify-center text-[10px] font-bold text-slate-950">
                         YD
                       </div>
-                      <span className="text-xs font-bold font-serif text-slate-900 dark:text-white">Yovarin Desk Studio</span>
+                      <span className="text-xs font-bold font-serif text-slate-900 dark:text-white">Softagenz Desk Studio</span>
                     </div>
                     <div className="flex items-center gap-2 px-3 py-1 bg-white/60 dark:bg-slate-900/60 rounded-lg border border-gold-500/25 text-[11px] text-slate-600 dark:text-slate-400">
                       <Search className="w-3.5 h-3.5 text-gold-600 dark:text-gold-400" />
@@ -206,7 +206,7 @@ export default function ProductsShowcase({ onOpenPilotDemo, onOpenConsultation }
           </div>
         )}
 
-        {/* Tab Content: Yovarin Pilot */}
+        {/* Tab Content: Softagenz Pilot */}
         {activeTab === 'pilot' && (
           <div className="mt-14 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center animate-in fade-in duration-300">
             <div className="lg:col-span-6 space-y-6">
@@ -217,7 +217,7 @@ export default function ProductsShowcase({ onOpenPilotDemo, onOpenConsultation }
                 Query Live Business Data in Natural Language — Zero Security Risk
               </h3>
               <p className="text-slate-600 dark:text-slate-300 text-sm sm:text-base leading-relaxed font-light">
-                Business owners and executives shouldn’t have to learn SQL or navigate 15 ERP nested menus to answer simple questions. <strong className="text-slate-900 dark:text-white font-medium">Yovarin Pilot</strong> lets you chat with your live business data in English, Roman Urdu, Urdu, or Arabic.
+                Business owners and executives shouldn’t have to learn SQL or navigate 15 ERP nested menus to answer simple questions. <strong className="text-slate-900 dark:text-white font-medium">Softagenz Pilot</strong> lets you chat with your live business data in English, Roman Urdu, Urdu, or Arabic.
               </p>
 
               <div className="space-y-3 pt-2">
@@ -290,7 +290,7 @@ export default function ProductsShowcase({ onOpenPilotDemo, onOpenConsultation }
                         <Bot className="w-4 h-4" />
                       </div>
                       <div>
-                        <div className="font-semibold font-serif text-slate-900 dark:text-white">Yovarin Pilot Assistant</div>
+                        <div className="font-semibold font-serif text-slate-900 dark:text-white">Softagenz Pilot Assistant</div>
                         <div className="text-[10px] text-cyan-700 dark:text-cyan-400 flex items-center gap-1 font-mono">
                           <span className="w-1.5 h-1.5 rounded-full bg-cyan-500"></span> Example • read-only ERP API
                         </div>

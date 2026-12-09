@@ -65,7 +65,7 @@ export default function HomePage() {
                   Bespoke Next.js 14 Web Development &amp; Cloud SaaS Applications
                 </h3>
                 <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 max-w-2xl font-light">
-                  Beyond ERPNext, Yovarin architects bespoke high-performance websites, customer self-service portals, and cloud SaaS platforms built on Next.js 14, React, and enterprise APIs.
+                  Beyond ERPNext, Softagenz architects bespoke high-performance websites, customer self-service portals, and cloud SaaS platforms built on Next.js 14, React, and enterprise APIs.
                 </p>
               </div>
 

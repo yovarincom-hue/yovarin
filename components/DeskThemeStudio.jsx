@@ -77,10 +77,10 @@ export default function DeskThemeStudio({ onOpenConsultation }) {
             <Palette className="w-3.5 h-3.5 text-gold-600 dark:text-gold-400" /> Interactive Theme Studio
           </div>
           <h2 className="text-3xl sm:text-4xl font-extrabold font-serif text-slate-900 dark:text-white tracking-tight">
-            Customize <span className="text-gradient-gold">Yovarin Desk</span> to Your Brand
+            Customize <span className="text-gradient-gold">Softagenz Desk</span> to Your Brand
           </h2>
           <p className="text-slate-600 dark:text-slate-400 text-sm font-light">
-            Toggle color themes, density settings, and navigation layouts below to see how ERPNext instantly updates with Yovarin Desk&apos;s CSS architecture.
+            Toggle color themes, density settings, and navigation layouts below to see how ERPNext instantly updates with Softagenz Desk&apos;s CSS architecture.
           </p>
         </div>
 
@@ -203,7 +203,7 @@ export default function DeskThemeStudio({ onOpenConsultation }) {
                     <div className={`w-6 h-6 rounded flex items-center justify-center font-bold text-xs ${selectedTheme.primary}`}>
                       Y
                     </div>
-                    <span className="font-bold tracking-tight">Yovarin Desk Preview</span>
+                    <span className="font-bold tracking-tight">Softagenz Desk Preview</span>
                     <span className="text-[10px] font-mono px-1.5 py-0.5 rounded bg-slate-500/20">Frappe v15</span>
                   </div>
                   <div className="flex items-center gap-2">

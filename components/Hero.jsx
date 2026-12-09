@@ -46,7 +46,7 @@ export default function Hero({ onOpenConsultation, onOpenPilotDemo }) {
 
           {/* Subtitle */}
           <p className="text-base sm:text-lg text-slate-600 dark:text-slate-300 max-w-2xl mx-auto leading-relaxed font-light">
-            Transition your organization from fragile spreadsheets and disconnected WhatsApp logs into a unified, high-performance <strong className="text-slate-900 dark:text-white font-medium">Next.js Web &amp; ERPNext ecosystem</strong> &bull; engineered with <strong className="text-gold-700 dark:text-gold-300 font-medium">Yovarin Desk</strong> and secure, read-only <strong className="text-cyan-700 dark:text-cyan-300 font-medium">AI Pilot</strong>.
+            Transition your organization from fragile spreadsheets and disconnected WhatsApp logs into a unified, high-performance <strong className="text-slate-900 dark:text-white font-medium">Next.js Web &amp; ERPNext ecosystem</strong> &bull; engineered with <strong className="text-gold-700 dark:text-gold-300 font-medium">Softagenz Desk</strong> and secure, read-only <strong className="text-cyan-700 dark:text-cyan-300 font-medium">AI Pilot</strong>.
           </p>
 
           {/* Action CTAs */}
@@ -126,7 +126,7 @@ export default function Hero({ onOpenConsultation, onOpenPilotDemo }) {
                     </div>
                     <div>
                       <div className="text-[11px] font-semibold text-gold-800 dark:text-gold-300 uppercase tracking-wider flex items-center gap-1.5 font-mono">
-                        <Bot className="w-3.5 h-3.5 text-gold-600 dark:text-gold-400" /> Yovarin Pilot Intelligence Brief
+                        <Bot className="w-3.5 h-3.5 text-gold-600 dark:text-gold-400" /> Softagenz Pilot Intelligence Brief
                       </div>
                       <div className="text-sm font-medium text-slate-900 dark:text-slate-100 mt-0.5">
                         &quot;Lahore Cable Factory: Extrusion Line 2 completed BOM #981. Copper scrap variance decreased by 4.2% below tolerance.&quot;

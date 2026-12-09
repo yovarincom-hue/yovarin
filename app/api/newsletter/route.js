@@ -46,7 +46,7 @@ export async function POST(request) {
       success: true,
       mode: dbResult.mode,
       alreadySubscribed: dbResult.alreadySubscribed,
-      message: 'Successfully subscribed to Yovarin Tech Dispatch.',
+      message: 'Successfully subscribed to Softagenz Tech Dispatch.',
     });
   } catch (error) {
     console.error('API /newsletter error:', error);

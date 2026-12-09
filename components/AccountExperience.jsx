@@ -124,7 +124,7 @@ export default function AccountExperience() {
               <span className="flex h-11 w-11 items-center justify-center rounded-2xl border border-gold-300/30 bg-gold-300/10">
                 <Crown className="h-5 w-5" />
               </span>
-              YOVARIN
+              SOFTAGENZ
             </Link>
           </div>
           <div className="relative max-w-md">
@@ -135,7 +135,7 @@ export default function AccountExperience() {
               Where thoughtful work finds <span className="text-gold-300">its place.</span>
             </h1>
             <p className="mt-5 max-w-sm text-sm leading-7 text-slate-300">
-              A quieter, more considered space for your Yovarin relationship. Secure by design, made to feel effortless.
+              A quieter, more considered space for your Softagenz relationship. Secure by design, made to feel effortless.
             </p>
             <div className="mt-9 flex items-center gap-3 text-xs text-slate-300">
               <ShieldCheck className="h-4 w-4 text-emerald-300" />
@@ -143,14 +143,14 @@ export default function AccountExperience() {
             </div>
           </div>
           <div className="relative flex items-center justify-between border-t border-white/10 pt-5 text-[10px] tracking-wide text-slate-400">
-            <span>YOVARIN TECHNOLOGIES</span>
+            <span>SOFTAGENZ TECHNOLOGIES</span>
             <span>DESIGNED FOR WHAT’S NEXT</span>
           </div>
         </aside>
 
         <section className="flex flex-col justify-center px-6 py-10 sm:px-12 lg:px-14 xl:px-20">
           <Link href="/" className="mb-10 inline-flex w-fit items-center gap-2 text-xs text-slate-500 transition hover:text-gold-700 dark:text-slate-400 dark:hover:text-gold-300">
-            <ArrowLeft className="h-3.5 w-3.5" /> Back to Yovarin
+            <ArrowLeft className="h-3.5 w-3.5" /> Back to Softagenz
           </Link>
           <div className="mb-8">
             <span className="mb-3 block text-[10px] font-semibold tracking-[0.24em] text-gold-700 dark:text-gold-300">

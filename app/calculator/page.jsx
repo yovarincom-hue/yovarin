@@ -34,7 +34,7 @@ export default function CalculatorPage() {
             </h1>
 
             <p className="text-slate-600 dark:text-slate-300 text-sm sm:text-base leading-relaxed font-light">
-              Calculate the true financial and operational cost of spreadsheet chaos, manual reconciliations, and WhatsApp order tracking vs a centralized Yovarin ERP deployment.
+              Calculate the true financial and operational cost of spreadsheet chaos, manual reconciliations, and WhatsApp order tracking vs a centralized Softagenz ERP deployment.
             </p>
           </div>
         </section>

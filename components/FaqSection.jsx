@@ -13,11 +13,11 @@ const FAQS = [
     a: "SAP and NetSuite cost hundreds of thousands of dollars in recurring seat licenses and lock you into proprietary vendor ecosystems. Odoo charges per module and per user with frequent license changes. ERPNext is 100% open-source, written in modern Python/JS, contains all modules out-of-the-box (Manufacturing, Accounts, Stock, HR, CRM) with zero per-user licensing fees. You own your system and your data forever."
   },
   {
-    q: "How does Yovarin Pilot protect ERP data?",
-    a: "Pilot only performs read-only queries through Frappe's permission-checked API, with allowed DocTypes and fields restricted by the service. Access is limited to approved Yovarin accounts. Questions and the minimum records needed to answer them are sent to the AI provider configured by the organization, so review that provider's data-processing terms and use a dedicated ERPNext account with narrowly scoped read permissions."
+    q: "How does Softagenz Pilot protect ERP data?",
+    a: "Pilot only performs read-only queries through Frappe's permission-checked API, with allowed DocTypes and fields restricted by the service. Access is limited to approved Softagenz accounts. Questions and the minimum records needed to answer them are sent to the AI provider configured by the organization, so review that provider's data-processing terms and use a dedicated ERPNext account with narrowly scoped read permissions."
   },
   {
-    q: "Our business has complex manufacturing with multi-level BOMs and subcontractors. Can Yovarin handle this?",
+    q: "Our business has complex manufacturing with multi-level BOMs and subcontractors. Can Softagenz handle this?",
     a: "Yes. In fact, complex manufacturing (such as high-voltage industrial cable production, automotive components, and food processing) is our primary specialization. We configure multi-stage routing, workstation capacities, subcontractor copper/raw material transfer logs, and automated scrap variance tracking right on the shop floor."
   },
   {
@@ -29,7 +29,7 @@ const FAQS = [
     a: "Absolutely. We specialize in deploying ERPNext on dedicated, hardened Linux VPS instances (Hetzner, AWS, DigitalOcean, or your on-premises datacenter). We configure automated hourly off-site encrypted backups to Amazon S3, SSL hardening, Fail2ban firewalls, and 99.98% uptime monitoring."
   },
   {
-    q: "What is included in Yovarin's post-launch SLA and maintenance agreement?",
+    q: "What is included in Softagenz's post-launch SLA and maintenance agreement?",
     a: "Our monthly SLA covers 24/7 technical monitoring, security patch applications, disaster recovery drills, DocType updates as your business workflows evolve, and a dedicated bilingual (Urdu & English) helpdesk for your operational staff."
   }
 ];

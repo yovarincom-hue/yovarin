@@ -59,7 +59,7 @@ export default function RoiCalculator({ onOpenConsultation }) {
             Calculate Your <span className="text-gradient-gold">ERP &amp; Automation ROI</span>
           </h2>
           <p className="text-slate-600 dark:text-slate-400 text-sm font-light">
-            Adjust the sliders below to estimate how many wasted operational hours and direct costs your company saves by migrating from manual workflows to Yovarin ERPNext.
+            Adjust the sliders below to estimate how many wasted operational hours and direct costs your company saves by migrating from manual workflows to Softagenz ERPNext.
           </p>
         </div>
 
@@ -161,7 +161,7 @@ export default function RoiCalculator({ onOpenConsultation }) {
                   { id: 'inventory', name: 'Inventory & Warehousing' },
                   { id: 'manufacturing', name: 'Manufacturing & BOMs' },
                   { id: 'sales', name: 'CRM & Sales Invoicing' },
-                  { id: 'pilot', name: 'Yovarin AI Pilot' },
+                  { id: 'pilot', name: 'Softagenz AI Pilot' },
                   { id: 'field', name: 'Field HSE & Mobile' }
                 ].map((mod) => (
                   <button

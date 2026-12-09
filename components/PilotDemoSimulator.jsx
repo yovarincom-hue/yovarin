@@ -84,7 +84,7 @@ export default function PilotDemoSimulator({ onOpenConsultation }) {
             <Bot className="w-3.5 h-3.5 text-gold-600 dark:text-gold-400" /> Read-Only AI Assistant
           </div>
           <h2 className="text-3xl sm:text-4xl font-extrabold font-serif text-slate-900 dark:text-white tracking-tight">
-            Experience <span className="text-gradient-gold">Yovarin Pilot</span> in Real-Time
+            Experience <span className="text-gradient-gold">Softagenz Pilot</span> in Real-Time
           </h2>
           <p className="text-slate-600 dark:text-slate-400 text-sm font-light">
           Ask a question against the configured ERPNext account. Pilot uses read-only ERP permissions and a configured AI service.
@@ -102,7 +102,7 @@ export default function PilotDemoSimulator({ onOpenConsultation }) {
               </div>
               <div>
                 <span className="text-sm font-bold text-slate-900 dark:text-white flex items-center gap-2">
-                  Yovarin Pilot Enterprise Terminal
+                  Softagenz Pilot Enterprise Terminal
                   <span className="text-[10px] font-mono px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border border-emerald-500/30">
                     READ ONLY
                   </span>
@@ -221,7 +221,7 @@ export default function PilotDemoSimulator({ onOpenConsultation }) {
             {/* Bottom Call to Action banner */}
             <div className="p-4 rounded-xl luxury-card-subtle border border-gold-500/30 flex flex-col sm:flex-row items-center justify-between gap-4">
               <div className="text-xs text-slate-700 dark:text-slate-300">
-                <strong className="text-slate-900 dark:text-white block font-medium">Need Yovarin Pilot for your organization?</strong>
+                <strong className="text-slate-900 dark:text-white block font-medium">Need Softagenz Pilot for your organization?</strong>
                 Configure an approved ERPNext connection and AI provider for your team.
               </div>
               <button

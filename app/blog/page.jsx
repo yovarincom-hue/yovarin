@@ -29,7 +29,7 @@ export const BLOG_POSTS = [
     category: 'Web Development',
     date: 'Nov 4, 2026',
     readTime: '6 min read',
-    author: 'Yovarin Engineering Team',
+    author: 'Softagenz Engineering Team',
     authorRole: 'Full-Stack Architects',
     featured: true,
     tags: ['Next.js 14', 'MERN Stack', 'React 19', 'Performance', 'SEO']
@@ -81,7 +81,7 @@ export const BLOG_POSTS = [
     category: 'SaaS Architecture',
     date: 'Sep 29, 2026',
     readTime: '9 min read',
-    author: 'Yovarin Engineering Team',
+    author: 'Softagenz Engineering Team',
     authorRole: 'Core Systems',
     featured: false,
     tags: ['Web Applications', 'Frappe API', 'Next.js', 'SaaS Portals']
@@ -175,7 +175,7 @@ export default function BlogPage() {
             </div>
             
             <h1 className="text-4xl sm:text-6xl font-extrabold text-white tracking-tight font-serif">
-              The <span className="text-gradient-gold">Yovarin</span> Dispatches
+              The <span className="text-gradient-gold">Softagenz</span> Dispatches
             </h1>
 
             <p className="text-slate-300 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto font-light">
@@ -378,7 +378,7 @@ export default function BlogPage() {
               <Mail className="w-6 h-6" />
             </div>
             <h3 className="text-2xl sm:text-3xl font-bold font-serif text-white">
-              The Yovarin Private Technical Dispatch
+              The Softagenz Private Technical Dispatch
             </h3>
             <p className="text-xs sm:text-sm text-slate-400 max-w-md mx-auto leading-relaxed font-light">
               Curated engineering blueprints on high-performance Next.js architectures, Frappe core development, and enterprise AI copilots. Zero marketing fluff.
@@ -387,7 +387,7 @@ export default function BlogPage() {
             {subscribed ? (
               <div className="p-3.5 rounded-xl bg-gold-500/20 text-gold-300 text-xs font-semibold inline-flex items-center gap-2 border border-gold-500/40">
                 <CheckCircle2 className="w-4 h-4 text-gold-400" />
-                Welcome. You are now subscribed to the Yovarin Private Dispatch.
+                Welcome. You are now subscribed to the Softagenz Private Dispatch.
               </div>
             ) : (
               <>

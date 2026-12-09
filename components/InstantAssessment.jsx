@@ -23,7 +23,7 @@ const BOTTLENECKS = [
     title: 'Spreadsheets & WhatsApp Chaos',
     icon: FileSpreadsheet,
     desc: 'Orders, delivery dates, and cashflows scattered across 20+ Excel sheets and WhatsApp groups.',
-    recommendation: 'Yovarin ERPNext Core + Automated Workflows',
+    recommendation: 'Softagenz ERPNext Core + Automated Workflows',
     estTimeline: '6 - 8 Weeks',
     estSavings: '$35,000+ / year',
     primaryModule: 'Accounts & Multi-Warehouse Stock'
@@ -33,7 +33,7 @@ const BOTTLENECKS = [
     title: 'Manufacturing Scrap & Untracked BOMs',
     icon: Factory,
     desc: 'Raw material leakage, manual copper/metal weight calculations, subcontractor delay.',
-    recommendation: 'Yovarin Manufacturing Suite + Shop Floor Terminals',
+    recommendation: 'Softagenz Manufacturing Suite + Shop Floor Terminals',
     estTimeline: '8 - 10 Weeks',
     estSavings: '42% Scrap Reduction',
     primaryModule: 'Multi-Level BOMs & Routing'
@@ -53,7 +53,7 @@ const BOTTLENECKS = [
     title: 'Multi-Warehouse Inventory Stockouts',
     icon: Boxes,
     desc: 'Regional depots out of sync, expired lots, unauthorized customer credit sales.',
-    recommendation: 'Yovarin Automated FIFO / FEFO Inventory Engine',
+    recommendation: 'Softagenz Automated FIFO / FEFO Inventory Engine',
     estTimeline: '6 Weeks',
     estSavings: '99.4% Stock Accuracy',
     primaryModule: 'Batch Expiry & Barcode Tracking'

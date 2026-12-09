@@ -301,7 +301,7 @@ export default function ContactPage() {
                           <option>Custom Web Development (Next.js)</option>
                           <option>Web Application / SaaS Portal</option>
                           <option>Legacy Excel Data Migration</option>
-                          <option>Yovarin Pilot AI Integration</option>
+                          <option>Softagenz Pilot AI Integration</option>
                           <option>Dedicated Cloud VPS Hosting</option>
                         </select>
                       </div>

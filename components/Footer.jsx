@@ -33,7 +33,7 @@ export default function Footer() {
             </Link>
             
             <p className="text-slate-600 dark:text-slate-400 text-xs leading-relaxed max-w-sm font-light">
-              Architecting bespoke Next.js web applications, full-cycle ERPNext enterprise deployments, Yovarin Desk design systems, and read-only AI copilots for discerning modern enterprises.
+              Architecting bespoke Next.js web applications, full-cycle ERPNext enterprise deployments, Softagenz Desk design systems, and read-only AI copilots for discerning modern enterprises.
             </p>
 
             <div className="pt-2 space-y-2 text-slate-700 dark:text-slate-300 text-xs">
@@ -78,7 +78,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link href="/products" className="hover:text-gold-600 dark:hover:text-gold-300 transition-colors">
-                  Yovarin Products Suite
+                  Softagenz Products Suite
                 </Link>
               </li>
               <li>
@@ -191,7 +191,7 @@ export default function Footer() {
         {/* Bottom Copyright Bar */}
         <div className="pt-12 mt-12 border-t border-gold-500/15 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-slate-500">
           <div>
-            &copy; {new Date().getFullYear()} Yovarin Technologies. All rights reserved. Architected with Next.js 14 &amp; Tailwind CSS.
+            &copy; {new Date().getFullYear()} Softagenz Technologies. All rights reserved. Architected with Next.js 14 &amp; Tailwind CSS.
             <span className="mx-1">|</span>
             Created by{' '}
             <a

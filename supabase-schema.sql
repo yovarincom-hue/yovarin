@@ -1,5 +1,5 @@
 -- ==============================================================================
--- Yovarin Technologies — Supabase Database Setup Schema
+-- Softagenz Technologies — Supabase Database Setup Schema
 -- Run this script in your Supabase Dashboard: SQL Editor -> New Query -> Run
 -- Associated Account Email: yovarin.com@gmail.com
 -- ==============================================================================

@@ -84,7 +84,7 @@ export default function BlogPostPage({ params }) {
               </div>
               <div>
                 <span className="text-slate-900 dark:text-white font-semibold block">{post.author}</span>
-                <span className="text-[11px] text-gold-700 dark:text-gold-400/90 font-mono">{post.authorRole} &bull; Yovarin Technologies</span>
+                <span className="text-[11px] text-gold-700 dark:text-gold-400/90 font-mono">{post.authorRole} &bull; Softagenz Technologies</span>
               </div>
             </div>
 
@@ -168,12 +168,12 @@ export default function BlogPostPage({ params }) {
           <div className="rounded-2xl border border-gold-500/25 bg-slate-950 p-5 space-y-3 font-mono text-xs shadow-2xl">
             <div className="flex items-center justify-between text-slate-400 pb-2 border-b border-slate-800">
               <span className="flex items-center gap-1.5 text-gold-400">
-                <Terminal className="w-3.5 h-3.5" /> yovarin_api_handler.py
+                <Terminal className="w-3.5 h-3.5" /> softagenz_api_handler.py
               </span>
               <span className="text-[10px] text-slate-500">Python 3.11</span>
             </div>
             <pre className="text-slate-200 overflow-x-auto pt-2 leading-relaxed">
-{`# Yovarin Secure Read-Only ERP Query Handler
+{`# Softagenz Secure Read-Only ERP Query Handler
 import frappe
 
 @frappe.whitelist()
