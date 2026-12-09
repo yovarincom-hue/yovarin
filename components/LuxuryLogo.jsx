@@ -10,9 +10,9 @@ export default function LuxuryLogo({ size = 'md', showSubtitle = true }) {
   };
 
   const svgSizes = {
-    sm: 'w-5 h-5',
-    md: 'w-6 h-6',
-    lg: 'w-7 h-7',
+    sm: 'w-6 h-6',
+    md: 'w-7 h-7',
+    lg: 'w-8 h-8',
   };
 
   const textSizes = {
@@ -33,15 +33,27 @@ export default function LuxuryLogo({ size = 'md', showSubtitle = true }) {
             xmlns="http://www.w3.org/2000/svg"
             aria-hidden="true"
           >
-            <path
-              d="M46 17c-4-4-9-6-15-6-9 0-15 5-15 12 0 6 5 9 14 11l5 1c8 2 12 5 12 11 0 7-6 12-15 12-7 0-13-3-17-7"
-              stroke="#e8c879"
-              strokeWidth="5"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            />
-            <path d="M32 26l5.5 6-5.5 6-5.5-6z" fill="#10b981" stroke="#fff0c2" strokeWidth="1" />
-            <circle cx="30.5" cy="30.5" r="1" fill="#fff" />
+            <text
+              x="8"
+              y="47"
+              fill="#d9b671"
+              fontFamily="Georgia, 'Times New Roman', serif"
+              fontSize="40"
+              fontWeight="500"
+            >
+              S
+            </text>
+            <text
+              x="30"
+              y="47"
+              fill="#f5e1b5"
+              fontFamily="Georgia, 'Times New Roman', serif"
+              fontSize="40"
+              fontWeight="500"
+            >
+              A
+            </text>
+            <path d="M32 29l4 4-4 4-4-4z" fill="#10b981" stroke="#fff0c2" strokeWidth="1" />
           </svg>
         </div>
       </div>
