@@ -35,7 +35,7 @@ export default function LuxuryLogo({ size = 'md', showSubtitle = true }) {
           >
             <text
               x="8"
-              y="47"
+              y="39"
               fill="#d9b671"
               fontFamily="Georgia, 'Times New Roman', serif"
               fontSize="40"
@@ -45,7 +45,7 @@ export default function LuxuryLogo({ size = 'md', showSubtitle = true }) {
             </text>
             <text
               x="30"
-              y="47"
+              y="55"
               fill="#f5e1b5"
               fontFamily="Georgia, 'Times New Roman', serif"
               fontSize="40"
@@ -53,7 +53,7 @@ export default function LuxuryLogo({ size = 'md', showSubtitle = true }) {
             >
               A
             </text>
-            <path d="M32 29l4 4-4 4-4-4z" fill="#10b981" stroke="#fff0c2" strokeWidth="1" />
+            <path d="M32 33l4 4-4 4-4-4z" fill="#10b981" stroke="#fff0c2" strokeWidth="1" />
           </svg>
         </div>
       </div>
